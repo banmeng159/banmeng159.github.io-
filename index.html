@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>迷宫游戏入口</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>迷宫游戏 · 游戏大厅入口</h1>
+    <p>这是静态首页，用于聚合入口和说明。</p>
+    <div class="cards">
+      <a class="card" id="local" href="http://127.0.0.1:5000" target="_blank">本机大厅 (127.0.0.1:5000)</a>
+      <a class="card" id="public" href="#" target="_blank">公网大厅（待填：ngrok/云服务器URL）</a>
+    </div>
+    <h2>使用说明</h2>
+    <ol>
+      <li>局域网内：确保后端已运行，然后使用本机或局域网IP访问。</li>
+      <li>跨网络：使用ngrok或云服务器将后端暴露到公网，并把公网地址填到本页“公网大厅”。</li>
+    </ol>
+    <footer>
+      <small>© 2025 Maze Game</small>
+    </footer>
+  </div>
+  <script>
+    // 如已获得公网地址，可在此处替换链接
+    // document.getElementById('public').href = 'https://你的公网域名';
+  </script>
+</body>
+</html>
